@@ -120,7 +120,7 @@ export default function Home() {
             </p>
             
             <a href="#services" className="btn-innovate">
-              Innovate Your Brand <span className="arrow">&rarr;</span>
+              Innovate Your Brand <span className="arrow">→</span>
             </a>
           </div>
 
@@ -220,7 +220,7 @@ export default function Home() {
             <span>WHAT WE DO</span>
           </div>
 
-          <div className="container" style={{ paddingLeft: '85px' }}>
+          <div className="container services-card-container">
             <div className="services-inner-layout">
               {/* Column 1: Services List */}
               <div className="services-col-list">
@@ -235,7 +235,7 @@ export default function Home() {
                   >
                     <span className="item-number">01</span>
                     <span className="item-title">UI/UX Design</span>
-                    <span className="item-arrow">&rarr;</span>
+                    <span className="item-arrow">→</span>
                   </div>
                   <div 
                     className={`service-list-item ${activeService === 1 ? 'active' : ''}`} 
@@ -243,7 +243,7 @@ export default function Home() {
                   >
                     <span className="item-number">02</span>
                     <span className="item-title">Web Development</span>
-                    <span className="item-arrow">&rarr;</span>
+                    <span className="item-arrow">→</span>
                   </div>
                   <div 
                     className={`service-list-item ${activeService === 2 ? 'active' : ''}`} 
@@ -251,7 +251,7 @@ export default function Home() {
                   >
                     <span className="item-number">03</span>
                     <span className="item-title">AI & Machine Learning</span>
-                    <span className="item-arrow">&rarr;</span>
+                    <span className="item-arrow">→</span>
                   </div>
                   <div 
                     className={`service-list-item ${activeService === 3 ? 'active' : ''}`} 
@@ -259,7 +259,7 @@ export default function Home() {
                   >
                     <span className="item-number">04</span>
                     <span className="item-title">Cloud Platforms</span>
-                    <span className="item-arrow">&rarr;</span>
+                    <span className="item-arrow">→</span>
                   </div>
                 </div>
               </div>
@@ -276,7 +276,7 @@ export default function Home() {
                   <p>Ever wondered how design magic happens?</p>
                   <a href="#contact" className="side-card-link">
                     <span>See how we work</span>
-                    <span className="arrow-circle">&nearr;</span>
+                    <span className="arrow-circle">↗</span>
                   </a>
                 </div>
                 
@@ -285,7 +285,7 @@ export default function Home() {
                   <p>Looking for design experts who can bring your vision to life?</p>
                   <a href="#contact" className="side-card-link dark-text">
                     <span>Meet our expert</span>
-                    <span className="arrow-circle-white">&nearr;</span>
+                    <span className="arrow-circle-white">↗</span>
                   </a>
                 </div>
               </div>
@@ -551,8 +551,8 @@ export default function Home() {
       {/* Running Marquee Row */}
       <div className="marquee-running-bar">
         <div className="marquee-running-content">
-          <span>UX Design &bull; App Design &bull; Dashboard Mockups &bull; Wireframes &bull; User Research &bull; UI Engineering &bull; </span>
-          <span>UX Design &bull; App Design &bull; Dashboard Mockups &bull; Wireframes &bull; User Research &bull; UI Engineering &bull; </span>
+          <span>UX Design • App Design • Dashboard Mockups • Wireframes • User Research • UI Engineering • </span>
+          <span>UX Design • App Design • Dashboard Mockups • Wireframes • User Research • UI Engineering • </span>
         </div>
       </div>
 

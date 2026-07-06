@@ -624,7 +624,6 @@ header.scrolled .capsule-nav-wrapper {
   filter: grayscale(100%) contrast(1.1);
 }
 
-/* Services container card and inner columns styling */
 .services-container-card {
   background: var(--bg-sec);
   border-top: 1px solid var(--card-border);
@@ -636,6 +635,10 @@ header.scrolled .capsule-nav-wrapper {
   position: relative;
   padding: 65px 0;
   overflow: hidden;
+}
+
+.services-card-container {
+  padding-left: 85px;
 }
 
 .services-vertical-tab {
@@ -1483,20 +1486,18 @@ header.scrolled .capsule-nav-wrapper {
     gap: 30px;
   }
   .services-container-card {
-    padding: 50px 30px 40px 30px;
+    padding: 50px 0;
+  }
+  .services-card-container {
+    padding-left: 20px;
+    padding-right: 20px;
   }
   .services-vertical-tab {
-    position: relative;
-    width: 100%;
-    height: 40px;
-    margin-bottom: 25px;
-    border-radius: 12px;
-  }
-  .services-vertical-tab span {
-    transform: none;
+    display: none;
   }
   .services-portrait-photo {
     min-height: 280px;
+    border-radius: 16px;
   }
   .project-item {
     grid-template-columns: 1fr;
@@ -1517,6 +1518,13 @@ header.scrolled .capsule-nav-wrapper {
   }
   .section-title-highlight {
     font-size: 30px;
+  }
+  .services-card-container {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+  .services-portrait-photo {
+    min-height: 240px;
   }
   .capsule-nav-wrapper {
     display: none; /* Let's hide the desktop navbar drawer on mobile, and trigger standard drop menu */
